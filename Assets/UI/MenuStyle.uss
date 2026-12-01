@@ -1,0 +1,7 @@
+:root {
+
+}
+
+Button:hover{
+    -unity-background-image-tint-color: gray;
+}

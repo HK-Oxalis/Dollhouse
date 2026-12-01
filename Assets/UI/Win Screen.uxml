@@ -1,6 +1,7 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <ui:Image source="project://database/Assets/Textures/Note_BG.png?fileID=2800000&amp;guid=fa8ce1939bffb494497520e6e47dd279&amp;type=3#Note_BG" style="flex-shrink: 0; flex-grow: 1; justify-content: center; -unity-font-definition: url(&quot;project://database/Assets/UI/SueEllenFrancisco-Regular.ttf?fileID=12800000&amp;guid=8860f5864b654fc4da7819ae797aa752&amp;type=3#SueEllenFrancisco-Regular&quot;);">
-        <ui:Label text="You Win" style="align-self: center; font-size: 40%; -unity-font-style: bold;"/>
-        <ui:Button text="Restart" style="align-self: center;"/>
+    <Style src="project://database/Assets/UI/MenuStyle.uss?fileID=7433441132597879392&amp;guid=074a19617a2fcb54c96f7bdfac1ffba7&amp;type=3#MenuStyle"/>
+    <ui:Image source="project://database/Assets/Textures/Note_BG.png?fileID=2800000&amp;guid=fa8ce1939bffb494497520e6e47dd279&amp;type=3#Note_BG" name="Image" style="flex-shrink: 0; flex-grow: 1; justify-content: center; -unity-font-definition: url(&quot;project://database/Assets/UI/SueEllenFrancisco-Regular.ttf?fileID=12800000&amp;guid=8860f5864b654fc4da7819ae797aa752&amp;type=3#SueEllenFrancisco-Regular&quot;); font-size: 55%;">
+        <ui:Label text="You Win" style="align-self: center; font-size: 60%; -unity-font-style: bold;"/>
+        <ui:Button text="Restart" style="align-self: center; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; background-image: url(&quot;project://database/Assets/Textures/Button.png?fileID=2800000&amp;guid=2bc23159297a5254393bce94930632f2&amp;type=3#Button&quot;); background-color: rgba(188, 188, 188, 0); -unity-slice-left: 800; -unity-slice-top: 400; -unity-slice-right: 800; -unity-slice-bottom: 400; -unity-slice-type: tiled;"/>
     </ui:Image>
 </ui:UXML>
