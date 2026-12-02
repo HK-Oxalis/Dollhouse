@@ -50548,7 +50548,7 @@ MonoBehaviour:
   m_PanelSettings: {fileID: 11400000, guid: 6224500d663110440ad8e8f4568c58f4, type: 2}
   m_ParentUI: {fileID: 0}
   sourceAsset: {fileID: 9197481963319205126, guid: 50f3904c3da80b84aa92aad529d60f82, type: 3}
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Position: 0
   m_WorldSpaceSizeMode: 1
   m_WorldSpaceWidth: 1920
@@ -57851,6 +57851,10 @@ PrefabInstance:
     - target: {fileID: 4471540166342163765, guid: 65060a7327ee11b4e99bce12420eb1f5, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 6031829667281118261, guid: 65060a7327ee11b4e99bce12420eb1f5, type: 3}
+      propertyPath: m_SortingOrder
+      value: -1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
