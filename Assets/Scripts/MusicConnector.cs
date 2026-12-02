@@ -10,7 +10,12 @@ public class MusicConnector : MonoBehaviour
     {
         monster = GameObject.Find("StealthHandler").GetComponent<MonsterVision>();
         
-        music = GameObject.Find("MusicManager").GetComponent<MusicManager>();
+        music = GameObject.Find("MusicManager")?.GetComponent<MusicManager>();
+
+        if (music == null)
+        {
+            return;
+        }
 
         monster.MonsterStartsLooking.AddListener(music.OnMonsterStartSearch);
         monster.MonsterStopsLooking.AddListener(music.OnMonsterEndSearch);

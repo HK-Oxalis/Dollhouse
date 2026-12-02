@@ -2,7 +2,10 @@ using UnityEngine;
 
 public class DoorOpeningInteraction : MonoBehaviour, IInteractable
 {
+    [SerializeField] private AudioClip interactSound;
+    
     private Animator animator;
+    private AudioSource audioSource;
 
     private bool isOpen = false;
     
@@ -11,11 +14,14 @@ public class DoorOpeningInteraction : MonoBehaviour, IInteractable
     void Start()
     {
         animator = GetComponent<Animator>();
+        audioSource = GetComponent<AudioSource>();
     }
 
     public void Interact()
     {
         isOpen = !isOpen;
+        
+        audioSource.PlayOneShot(interactSound);
 
         if (isOpen)
         {
