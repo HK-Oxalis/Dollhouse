@@ -563,7 +563,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acba4c7bf4a67994c9646acd3f7f4dbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneChangeButton
-  destinationSceneIndex: 2
+  destinationSceneIndex: 1
   buttonName: StartButton
 --- !u!114 &1885303278
 MonoBehaviour:

@@ -20,6 +20,6 @@ public class SceneChangeButton : MonoBehaviour
 
     public void ChangeScene()
     {
-        SceneManager.LoadScene(destinationSceneIndex);
+        SceneManager.LoadSceneAsync(destinationSceneIndex);
     }
 }

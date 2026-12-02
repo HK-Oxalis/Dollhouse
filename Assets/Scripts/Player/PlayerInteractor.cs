@@ -25,6 +25,10 @@ public class PlayerInteractor : MonoBehaviour
     }
 
     public void CheckInteractables(InputAction.CallbackContext context){
+        if (context.canceled == true)
+        {
+            return;
+        }
         
         int layerMask = 1 << 7; 
         RaycastHit hit_Object;
