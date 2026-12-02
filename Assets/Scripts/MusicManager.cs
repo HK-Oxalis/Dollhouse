@@ -10,8 +10,9 @@ public class MusicManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        //DontDestroyOnLoad(gameObject);
+        DontDestroyOnLoad(gameObject);
         audioSource = GetComponent<AudioSource>();
+        audioSource.generator = normalMusic;
     }
 
     public void OnMonsterStartSearch()
@@ -22,14 +23,7 @@ public class MusicManager : MonoBehaviour
     
     public void OnMonsterEndSearch()
     {
-        if (normalMusic)
-        {
-            audioSource.generator = normalMusic;
-        }
-        else
-        {
-            audioSource.Stop();
-            audioSource.generator = null;
-        }
+        audioSource.generator = normalMusic;
+        audioSource.Play();
     }
 }

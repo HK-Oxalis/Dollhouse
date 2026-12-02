@@ -34,7 +34,7 @@ Material:
     - _Colour_Depth_Saturation: 100
     - _Colour_Depth_Value: 32
     - _Dither_Strength: 4.35
-    - _Dither_Threshold: 0.75
+    - _Dither_Threshold: 0.85
     - _Texture_Multiplier: 5
     - _Value_Brightness_Offset: 1.7
     m_Colors:

@@ -101,6 +101,7 @@ GameObject:
   - component: {fileID: 6001351679245948580}
   - component: {fileID: 5614754882195821373}
   - component: {fileID: 3878327238553548091}
+  - component: {fileID: 2563583994074176814}
   m_Layer: 0
   m_Name: door_2
   m_TagString: Untagged
@@ -180,6 +181,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &2563583994074176814
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230104175302386658}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.012279196, y: 0.07999997, z: 0.010000002}
+  m_Center: {x: 0.0063604377, y: 0.0053279577, z: 0.005002853}
 --- !u!1 &1087882932579959221
 GameObject:
   m_ObjectHideFlags: 0
@@ -527,6 +549,7 @@ GameObject:
   - component: {fileID: 7082312756286708488}
   - component: {fileID: 5901109624821555945}
   - component: {fileID: 1238355782705899699}
+  - component: {fileID: 1702169572511801139}
   m_Layer: 0
   m_Name: door
   m_TagString: Untagged
@@ -606,6 +629,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &1702169572511801139
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3412756094317985347}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.012617938, y: 0.080000006, z: 0.010000001}
+  m_Center: {x: 0.0061911563, y: 0.004311981, z: 0.0049972315}
 --- !u!1 &5072184545452019573
 GameObject:
   m_ObjectHideFlags: 0
@@ -618,6 +662,8 @@ GameObject:
   - component: {fileID: 1074334335578088621}
   - component: {fileID: 6809792525507013952}
   - component: {fileID: 1495169108234903575}
+  - component: {fileID: 5600116954778074057}
+  - component: {fileID: 327276364946516077}
   m_Layer: 7
   m_Name: Cardboard box
   m_TagString: Untagged
@@ -700,8 +746,50 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.4137068, y: 0.5517627, z: 1.6636536}
-  m_Center: {x: -1.4504993, y: 0.16433273, z: -1.8910939}
+  m_Size: {x: 3.4137068, y: 0.5517624, z: 1.8903421}
+  m_Center: {x: -1.4504993, y: 0.16433305, z: -1.7777495}
+--- !u!65 &5600116954778074057
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5072184545452019573}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 2.5087504, z: 1.7264779}
+  m_Center: {x: 0.000002545059, y: -0.75437576, z: -1.7504005}
+--- !u!65 &327276364946516077
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5072184545452019573}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.1648166, y: 2.7577083, z: 2.0015545}
+  m_Center: {x: -2.7268958, y: -0.87884015, z: -1.9355448}
 --- !u!1 &7971263415741936893
 GameObject:
   m_ObjectHideFlags: 0
